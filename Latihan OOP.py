@@ -270,7 +270,7 @@ blank(50)
 try:
     print(par1.__pin)
 except:
-    print("You can't see the pin directly")
+    print("You can't see your own directly")
 print(f"You forcefully see your own pin: {par1._Parent__pin}")
 
 try:
